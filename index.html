@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>채연의 방</title>
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="icon" href="./img/우사기.png">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  </head>
+
+  <body>
+    <main class="room">
+      <header class="header">
+        <p id="menuBtn">[채연-<span class="charName">우사기</span>]이의 방 ▾</p>
+        <button id="bgmBtn" onclick="toggleBgm()">🔇 BGM</button>
+        <p>♥ ♥ ♥</p>
+      </header>
+
+      <nav id="menu">
+        <a href="player.html">캐릭터 선택</a>
+        <a href="computer.html">컴퓨터</a>
+        <a href="window.html">창밖 풍경</a>
+        <a href="phone.html">핸드폰</a>
+        <a href="album.html">앨범</a>
+        <a href="letter.html">편지함</a>
+      </nav>
+
+      <section class="wall">
+        <div class="left">
+          <a href="computer.html">
+            <img alt="노트북" class="computer" src="./img/노트북.png" />
+          </a>
+          <a href="empty.html">
+            <img alt="책상" class="desk" src="./img/책상.png" />
+          </a>
+        </div>
+
+        <a class="window-link" href="window.html">
+          <img alt="창문" class="window" src="./img/창문.png" />
+        </a>
+
+        <div class="right">
+          <div class="item">
+            <a href="phone.html">
+              <img alt="핸드폰" class="phone" src="./img/핸드폰.png" />
+            </a>
+            <a href="album.html">
+              <img alt="앨범" class="album" src="./img/앨범.png" />
+            </a>
+          </div>
+
+          <a href="empty.html">
+            <img alt="서랍" class="drawer" src="./img/서랍.png" />
+          </a>
+        </div>
+      </section>
+
+      <section class="floor">
+        <div class="character">
+          <a href="player.html">
+            <img alt="내 캐릭터" class="player charImg" src="./img/우사기.png" />
+          </a>
+          <a href="empty.html">
+            <img alt="러그" class="rug" src="./img/러그.png" />
+          </a>
+        </div>
+
+        <a class="letter-link" href="letter.html">
+          <img alt="편지함" class="letter" src="./img/편지함.png" />
+        </a>
+      </section>
+
+      <aside class="message" data-aos="fade-up">
+        <h3>CHAEYEON</h3>
+        <p>내 방에 온 걸 환영해! 궁금한 물건을 눌러 봐.</p>
+      </aside>
+    </main>
+
+    <audio id="bgm" src="./bgm/bgm.mp3" loop></audio>
+
+    <dialog id="roomModal">
+      <button class="close" onclick="closeRoom()">✕</button>
+      <iframe id="roomFrame"></iframe>
+    </dialog>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="./js/common.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>

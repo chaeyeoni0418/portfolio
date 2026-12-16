@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>캐릭터 선택</title>
+    <link rel="stylesheet" href="./css/player.css" />
+  </head>
+
+  <body>
+    <div class="box">
+      <header class="header">
+        <p>[채연-<span class="charName">우사기</span>]의 캐릭터선택</p>
+        <p>♥ ♥ ♥</p>
+      </header>
+
+      <main class="main">
+        <div class="boxes">
+          <div class="box1">
+            <img
+              alt="캐릭터 미리보기"
+              id="photo"
+              class="charImg"
+              src="./img/우사기.png"
+            />
+          </div>
+
+          <div class="box2">
+            <p>이름 : 송채연</p>
+            <p>전공 : 데이터클라우드공학과</p>
+            <p>학년 : 2학년</p>
+
+            <h3>별명 및 캐릭터 선택</h3>
+
+            <div class="btns">
+              <button onclick="change('우사기')">
+                <img alt="" src="./img/우사기.png" />
+                우사기
+              </button>
+
+              <button onclick="change('치이카와')">
+                <img alt="" src="./img/치이카와.png" />
+                치이카와
+              </button>
+
+              <button onclick="change('하치와레')">
+                <img alt="" src="./img/하치와레.png" />
+                하치와레
+              </button>
+
+              <button onclick="change('쿠리만쥬')">
+                <img alt="" src="./img/쿠리만쥬.png" />
+                쿠리만쥬
+              </button>
+
+              <button onclick="change('시사')">
+                <img alt="" src="./img/시사.png" />
+                시사
+              </button>
+
+              <button onclick="change('모몽가')">
+                <img alt="" src="./img/모몽가.png" />
+                모몽가
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="messages">
+          <div>
+            <h3 id="name">CHAEYEON</h3>
+            <p id="talk">마음에 드는 캐릭터를 고르세요!</p>
+          </div>
+
+          <input type="button" value="선택" onclick="save()" />
+        </div>
+
+        <nav><a href="index.html">◀ 방으로 돌아가기</a></nav>
+      </main>
+    </div>
+
+    <script src="./js/common.js"></script>
+    <script src="./js/player.js"></script>
+  </body>
+</html>
