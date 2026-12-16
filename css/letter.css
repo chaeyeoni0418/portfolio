@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+}
+
+.box {
+    width: 750px;
+    margin: 8px auto;
+    border: 10px solid #393b42;
+    border-radius: 15px;
+    background-color: #eeeadd;
+}
+
+.header {
+    background-color: #193b21;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.main {
+    text-align: center;
+    padding: 10px;
+}
+
+.letter {
+    width: 80px;
+    margin-bottom: 5px;
+}
+
+.main h3 {
+    color: #495645;
+    margin-bottom: 10px;
+}
+
+.boxes {
+    background-color: white;
+    border: 2px solid #495645;
+    margin: 8px 0;
+    padding: 5px 15px;
+}
+
+.box1, .box2, .box3, .box4 {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #d8d5ca;
+}
+
+.box4 {
+    border-bottom: none;
+}
+
+.profile {
+    width: 45px;
+    margin-right: 15px;
+}
+
+.text {
+    text-align: left;
+}
+
+.text h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.text p {
+    color: gray;
+    font-size: 14px;
+}
+
+.right {
+    margin-left: auto;
+    text-align: right;
+}
+
+.time {
+    display: block;
+    color: gray;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.num {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: #f15252;
+    color: white;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.main a {
+    display: inline-block;
+    background-color: #495645;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    .box {
+        width: 90%;
+        border: 5px solid #393b42;
+    }
+
+    .header {
+        font-size: 12px;
+    }
+
+    .boxes {
+        padding: 5px;
+    }
+
+    .profile {
+        width: 30px;
+        margin-right: 8px;
+    }
+
+    .text h4 {
+        font-size: 15px;
+    }
+
+    .text p {
+        font-size: 12px;
+    }
+
+    .right {
+        margin-left: 5px;
+    }
+
+    .time {
+        font-size: 10px;
+    }
+
+    .num {
+        width: 20px;
+        height: 20px;
+        line-height: 20px;
+        font-size: 12px;
+    }
+}

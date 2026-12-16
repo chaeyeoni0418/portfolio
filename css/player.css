@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+}
+
+.header {
+    background-color: #193b21;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.box {
+    width: 750px;
+    margin: 8px auto;
+    border: 10px solid #393b42;
+    border-radius: 15px;
+    background-color: #eeeadd;
+}
+
+.main {
+    text-align: center;
+    padding: 10px;
+}
+
+.boxes {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 5px;
+}
+
+.box1 {
+    padding: 10px;
+}
+
+#photo {
+    width: 180px;
+    height: 220px;
+}
+
+.box2 {
+    text-align: left;
+    color: #495645;
+}
+
+.box2 p {
+    margin: 5px 0;
+}
+
+.box2 h3 {
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 320px;
+}
+
+.btns button {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #89957d;
+    border-radius: 10px;
+    padding: 5px;
+    width: 150px;
+    gap: 10px;
+}
+
+.btns img {
+    width: 35px;
+    height: 35px;
+}
+
+.btns button:hover {
+    background-color: #d5ddc8;
+}
+
+.messages {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.messages div {
+    width: 85%;
+    background-color: white;
+    border: 2px solid #495645;
+    text-align: left;
+    padding: 10px;
+}
+
+.messages input {
+    width: 15%;
+    background-color: #495645;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+.main a {
+    display: inline-block;
+    background-color: #495645;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+
+    .box {
+        width: 90%;
+        border: 5px solid #393b42;
+    }
+
+    .header {
+        font-size: 12px;
+    }
+
+    .boxes {
+        flex-direction: column;
+    }
+
+    #photo {
+        width: 130px;
+        height: 150px;
+        object-fit: contain;
+    }
+
+    .box2 {
+        width: 100%;
+    }
+
+    .btns {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .btns button {
+        width: 45%;
+    }
+
+    .btns img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .messages {
+        font-size: 13px;
+    }
+
+    .messages div {
+        width: 75%;
+    }
+
+    .messages input {
+        width: 25%;
+        font-size: 13px;
+    }
+}
